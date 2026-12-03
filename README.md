@@ -1,5 +1,8 @@
 # দিনসাথী (DinSathi)
 
+
+<img src="https://raw.githubusercontent.com/mahadi2002/mahadi2002/main/assets/diagrams/dinsathi.svg" width="100%" alt="দিনসাথী: add tasks and habits → build a streak → start a focus timer → review your day"/>
+
 A Bangla-language daily planner and reminder app — tasks, recurring to-dos,
 lists, a habit tracker with streaks, a focus timer, and a daily review.
 Free, login-or-registered access only — no subscription, no billing.
